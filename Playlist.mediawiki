@@ -5,14 +5,14 @@
 #EXTM3U
 #EXTINF:-1,Россия 24
 # live-поток
-http://sci-smart.ru:8001/trid/407/Россия 24
+http://192.168.0.1:8001/trid/407/Россия 24
 
 #EXTINF:-1,Hitman
 # файл .torrent скачан с обычного трекера, nnm-cub или rutracker. Переопределяется title
-http://sci-smart.ru:8001/torrent/hitman.torrent/Хитмэн. Агент 47
+http://192.168.0.1:8001/torrent/hitman.torrent/Хитмэн. Агент 47
 
 #EXTINF:-1,Z-Nation S01E10
 # title не переопределяется, будет вытащен из ответа на LOADASYNC
 # если вытащить не получится, вместо title будет название .torrent-файла
-http://sci-smart.ru:8001/torrent/Z.Nation.S01E10.1080p.rus.LostFilm.TV.mkv.torrent
+http://192.168.0.1:8001/torrent/Z.Nation.S01E10.1080p.rus.LostFilm.TV.mkv.torrent
 </pre>
