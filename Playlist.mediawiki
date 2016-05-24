@@ -32,4 +32,4 @@ response={"status": 2, "files": [["The.Big.Bang.Theory.S02E01.Bad.Fish.Paradigm.
 * по PID: <code>http://server:port/pid/<pid>/CustomTitle</code>
 * по trid (torrent-tv translation ID, например http://torrent-tv.ru/torrent-online.php?translation=1081): <code>http://server:port/trid/1081/365 Дней</code>
 * torrent файл из папки /STORAGE/FILES: <code>http://server:port/torrent/<trtfilename.torrent>[/CustomTitle]</code>
-
+* acelive-id (например http://content.asplaylist.net/cdn/223_all.acelive): http://server:port/acelive/223/Россия 24
