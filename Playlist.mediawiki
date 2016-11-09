@@ -3,9 +3,17 @@
 === list.m3u ===
 <pre>
 #EXTM3U
+
+#EXTINF:-1,.torrent-файлы /STORAGE/FILES
+http://192.168.0.1:8001/torrent/playlist.m3u
+
 #EXTINF:-1,Россия 24
-# live-поток
-http://192.168.0.1:8001/trid/407/Россия 24
+# live-поток, без парсинга torrent-tv (acelive-ссылка)
+http://192.168.0.1:8001/ttv/acelive/223/Россия 24
+
+#EXTINF:-1,2x2
+# парсинг источника с сайта torrent-tv.ru
+http://192.168.0.1:8001/ttv/trid/390/2x2
 
 #EXTINF:-1,Hitman
 # файл .torrent скачан с обычного трекера, nnm-cub или rutracker. Переопределяется title
@@ -29,7 +37,7 @@ response={"status": 2, "files": [["The.Big.Bang.Theory.S02E01.Bad.Fish.Paradigm.
 </pre>
 
 === Поддерживаемые способы запуска контента ===
-* по PID: <code>http://server:port/pid/<pid>/CustomTitle</code>
-* по trid (torrent-tv translation ID, например http://torrent-tv.ru/torrent-online.php?translation=1081): <code>http://server:port/trid/1081/365 Дней</code>
+* по PID: <code>http://server:port/ttv/pid/<pid>/CustomTitle</code>
+* по trid (torrent-tv translation ID, например http://torrent-tv.ru/torrent-online.php?translation=1081): <code>http://server:port/ttv/trid/1081/365 Дней</code>
 * torrent файл из папки /STORAGE/FILES: <code>http://server:port/torrent/<trtfilename.torrent>[/CustomTitle]</code>
-* acelive-id (например http://content.asplaylist.net/cdn/223_all.acelive): http://server:port/acelive/223/Россия 24
+* acelive-id (например http://content.asplaylist.net/cdn/223_all.acelive): http://server:port/ttv/acelive/223/Россия 24
