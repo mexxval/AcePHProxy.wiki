@@ -1,13 +1,6 @@
 ### Welcome to the AcePHProxy wiki!
 Софт предназначен для трансляции Torrent-TV на любое устройство, умеющее проигрывать видео по протоколу HTTP.
 
-### Requirements
-требуется модуль ncurses для php, устанавливается так
-
-`pecl install ncurses`
-
-для pecl требуется php5-dev и php-pear
-
 
 ### Features
 * Воспроизведение torrent-tv потоков с сайта torrent-tv.ru (требуется подписка, 2р в день)
@@ -17,6 +10,8 @@
 * Число одновременно транслируемых ТВ-каналов или .torrent-файлов ограничено только свободной памятью
 * приятный консольный ncurses-UI
 * XBMC-related: уведомления клиента при ошибках запуска, пропадании инета, проблемах с ace-сервером, набор workarounds для повышения качества работы XBMC с AcePHProxy
+* поддержка различных интерфейсов (ncurses, websocket, text), возможна работа и без UI
+
 
 ### запуск
 рекомендуемый способ запуска - в сессии screen. Установка screen - `aptitude install screen`
@@ -47,3 +42,11 @@
 
 ### Пример плейлиста
 см. тут https://github.com/mexxval/AcePHProxy/wiki/Playlist
+
+### Ncurses UI
+рекомендуется модуль ncurses для php, устанавливается так
+
+`pecl install ncurses`
+
+для pecl требуется php5-dev и php-pear
+
