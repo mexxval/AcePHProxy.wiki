@@ -43,10 +43,3 @@
 ### Пример плейлиста
 см. тут https://github.com/mexxval/AcePHProxy/wiki/Playlist
 
-### Ncurses UI
-рекомендуется модуль ncurses для php, устанавливается так
-
-`pecl install ncurses`
-
-для pecl требуется php5-dev и php-pear
-
