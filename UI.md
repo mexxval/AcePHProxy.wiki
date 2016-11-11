@@ -1,5 +1,7 @@
 активные UI перечисляются в json-конфиг-файле res/.acePHProxy.settings в секции "ui"
+
 доступные варианты: text, ncurses, websocket
+
 text и ncurses нельзя использовать вместе
 
 
